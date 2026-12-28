@@ -1,0 +1,14 @@
+format: 1
+name: starter-pack
+summary: Three reviewers (business reader, technical reader, line editor), a meta-reviewer, a plain voice and an answer-page template.
+licence: CC-BY-4.0
+maintainer: cbergh
+tags: [general, reviewers, plain-language, editing, answer-page]
+requires: dockitchen >=0.7
+version: 1.0.0
+homepage: https://github.com/DataKitchen/dockitchen-pack-starter
+contents:
+  reviewers: [business-reader, technical-reader, line-editor]
+  judges: [meta-reviewer]
+  writers: [plain]
+  templates: [answer-page]
