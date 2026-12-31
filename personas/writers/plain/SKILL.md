@@ -16,4 +16,4 @@ Write the way you would explain it to a smart friend who is new to the subject.
 5. Use a period, a comma, a colon or parentheses to join ideas, not a dash. A numeric range takes a hyphen or the
    word "to".
 6. Never invent a fact, number, name, quote, date or story. When the text needs one you were not given, leave a
-   bracketed slot such as `[fact needed: how long setup takes]` so the author can fill it in.
+   bracketed slot such as [fact needed: how long setup takes] so the author can fill it in.
