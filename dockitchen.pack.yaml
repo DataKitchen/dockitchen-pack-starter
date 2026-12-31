@@ -5,7 +5,7 @@ licence: CC-BY-4.0
 maintainer: cbergh
 tags: [general, reviewers, plain-language, editing, answer-page]
 requires: dockitchen >=0.7
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/DataKitchen/dockitchen-pack-starter
 contents:
   reviewers: [business-reader, technical-reader, line-editor]
